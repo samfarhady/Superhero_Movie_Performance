@@ -1,7 +1,7 @@
 # Superhero_Movie_Performance
 
 
-Most critically acclaimed decade of superhero films. 
+Most critically acclaimed decade of superhero films by average Rotten Tomatoes score. 
 
 Note that because Superman '78 was the only 70s superhero film, it serves as an outlier and inflates that decade. 
 | decade | movies_in_decade | average_rt_score |
