@@ -1,0 +1,125 @@
+﻿Film,U.S. release date,Domestic Box Office,International Box Office,Worldwide Box Office,Budget,MCU,Phase,Distributor,MPAA Rating,Character Family,RT Score,Inflation Adjusted Worldwide Box Office,Inflation Adjusted Budget,2.5 x Unadjusted Budget,Break Even
+Superman (1978),15/12/1978,"$134,478,449 ","$166,000,000 ","$300,478,449 ","$55,000,000 ",FALSE,NA,Warner Bros.,PG,Superman,94,"$1,404,237,104 ","$257,033,544 ","$137,500,000 ",Success
+Superman II,19/06/1981,"$108,185,706 ","$108,200,000 ","$216,385,706 ","$54,000,000 ",FALSE,NA,Warner Bros.,PG,Superman,83,"$725,336,273 ","$181,010,842 ","$135,000,000 ",Success
+Superman III,17/06/1983,"$59,950,623 ","$20,300,000 ","$80,250,623 ","$39,000,000 ",FALSE,NA,Warner Bros.,PG,Superman,29,"$245,506,947 ","$119,310,861 ","$97,500,000 ",Flop
+Supergirl (1984),21/11/1984,"$14,296,438 ",,"$14,296,438 ","$35,000,000 ",FALSE,NA,Tri-Star Pictures,PG,Superman Allies & Villains,8,"$41,926,345 ","$102,642,497 ","$87,500,000 ",Flop
+Howard the Duck,1/8/1986,"$16,295,774 ","$21,667,000 ","$37,962,774 ","$37,000,000 ",FALSE,NA,Universal Pictures,PG,Howard the Duck,13,"$37,962,774 ","$37,000,000 ","$92,500,000 ",Flop
+Superman IV: The Quest for Peace,24/07/1987,"$15,681,020 ","$14,600,000 ","$30,281,020 ","$17,000,000 ",FALSE,NA,Warner Bros.,PG,Superman,10,"$81,220,728 ","$45,597,948 ","$42,500,000 ",Flop
+The Return of Swamp Thing,12/5/1989,"$192,816 ","$82,112 ","$274,928 ","$3,000,000 ",FALSE,NA,Millimeter Films,PG-13,Swamp Thing,44,"$675,573 ","$7,371,813 ","$7,500,000 ",Flop
+Batman,23/06/1989,"$251,409,241 ","$160,160,000 ","$411,569,241 ","$35,000,000 ",FALSE,NA,Warner Bros.,PG-13,Batman,76,"$1,011,337,092 ","$86,004,479 ","$87,500,000 ",Success
+The Punisher,5/10/1989,$0 ,"$30,000,000 ","$30,000,000 ","$9,000,000 ",FALSE,NA,New World International,R,Punisher,25,"$30,000,000 ","$9,000,000 ","$22,500,000 ",Success
+Batman Returns,19/06/1992,"$162,924,631 ","$104,010,057 ","$266,934,688 ","$80,000,000 ",FALSE,NA,Warner Bros.,PG-13,Batman,81,"$579,725,033 ","$173,742,884 ","$200,000,000 ",Success
+Batman: Mask of the Phantasm,25/12/1993,"$5,635,204 ","$213,000 ","$5,848,204 ","$5,600,000 ",FALSE,NA,Warner Bros.,PG,Batman,82,"$12,331,882 ","$11,808,504 ","$14,000,000 ",Flop
+Batman Forever,16/06/1995,"$184,069,126 ","$152,498,032 ","$336,567,158 ","$100,000,000 ",FALSE,NA,Warner Bros.,PG-13,Batman,40,"$672,916,968 ","$199,935,422 ","$250,000,000 ",Success
+Batman & Robin,20/06/1997,"$107,353,792 ","$130,900,196 ","$238,253,988 ","$125,000,000 ",FALSE,NA,Warner Bros.,PG-13,Batman,11,"$452,313,815 ","$237,306,529 ","$312,500,000 ",Flop
+Steel,15/08/1997,"$1,710,972 ","$91,000 ","$1,801,972 ","$16,000,000 ",FALSE,NA,Warner Bros.,PG-13,Superman,12,"$3,420,958 ","$30,375,236 ","$40,000,000 ",Flop
+Blade,21/08/1998,"$70,087,718 ","$61,123,659 ","$131,211,377 ","$45,000,000 ",FALSE,NA,New Line Cinema,R,Blade,58,"$131,211,377 ","$45,000,000 ","$112,500,000 ",Success
+X-Men,14/07/2000,"$157,299,718 ","$139,039,810 ","$296,339,528 ","$75,000,000 ",FALSE,NA,Twentieth Century Fox,PG-13,X-Men,82,"$296,339,528 ","$75,000,000 ","$187,500,000 ",Success
+Blade II,22/03/2002,"$82,348,319 ","$72,661,713 ","$155,010,032 ","$54,000,000 ",FALSE,NA,New Line Cinema,R,Blade,57,"$155,010,032 ","$54,000,000 ","$135,000,000 ",Success
+Spider-Man,3/5/2002,"$407,022,860 ","$418,002,176 ","$825,025,036 ","$139,000,000 ",FALSE,NA,Sony Pictures Entertainment ,PG-13,Spider-Man,90,"$825,025,036 ","$139,000,000 ","$347,500,000 ",Success
+Daredevil,14/02/2003,"$102,543,518 ","$76,636,200 ","$179,179,718 ","$78,000,000 ",FALSE,NA,Twentieth Century Fox,PG-13,Daredevil,43,"$179,179,718 ","$78,000,000 ","$195,000,000 ",Flop
+X2,30/04/2003,"$214,949,694 ","$192,761,855 ","$407,711,549 ","$110,000,000 ",FALSE,NA,Twentieth Century Fox,PG-13,X-Men,85,"$407,711,549 ","$110,000,000 ","$275,000,000 ",Success
+Hulk,20/06/2003,"$132,177,234 ","$113,107,931 ","$245,285,165 ","$137,000,000 ",FALSE,NA,Universal Pictures,PG-13,Hulk,63,"$245,285,165 ","$137,000,000 ","$342,500,000 ",Flop
+The Punisher,16/04/2004,"$33,810,189 ","$20,889,916 ","$54,700,105 ","$33,000,000 ",FALSE,NA,Lions Gate Films,R,Punisher,29,"$54,700,105 ","$33,000,000 ","$82,500,000 ",Flop
+Spider-Man 2,30/06/2004,"$373,585,825 ","$415,390,628 ","$788,976,453 ","$200,000,000 ",FALSE,NA,Sony Pictures Entertainment ,PG-13,Spider-Man,93,"$788,976,453 ","$200,000,000 ","$500,000,000 ",Success
+Catwoman ,23/07/2004,"$40,202,379 ","$42,200,000 ","$82,402,379 ","$100,000,000 ",FALSE,NA,Warner Bros.,PG-13,Batman Allies & Villains,8,"$132,917,604 ","$161,303,115 ","$250,000,000 ",Flop
+Blade: Trinity,8/12/2004,"$52,411,906 ","$79,565,998 ","$131,977,904 ","$65,000,000 ",FALSE,NA,New Line Cinema,R,Blade,24,"$131,977,904 ","$65,000,000 ","$162,500,000 ",Flop
+Elektra,14/01/2005,"$24,409,722 ","$32,585,924 ","$56,995,646 ","$43,000,000 ",FALSE,NA,Twentieth Century Fox,PG-13,Daredevil,11,"$56,995,646 ","$43,000,000 ","$107,500,000 ",Flop
+Constantine,18/02/2005,"$75,976,178 ","$154,908,550 ","$230,884,728 ","$100,000,000 ",FALSE,NA,Warner Bros.,R,Constantine,46,"$360,219,878 ","$156,017,196 ","$250,000,000 ",Flop
+Batman Begins,15/06/2005,"$206,863,479 ","$168,435,467 ","$375,298,946 ","$150,000,000 ",FALSE,NA,Warner Bros.,PG-13,Batman,85,"$585,530,891 ","$234,025,794 ","$375,000,000 ",Success
+Fantastic Four (2005),8/7/2005,"$154,696,080 ","$178,839,854 ","$333,535,934 ","$100,000,000 ",FALSE,NA,Twentieth Century Fox,PG-13,Fantastic Four,28,"$333,535,934 ","$100,000,000 ","$250,000,000 ",Success
+X-Men: The Last Stand,26/05/2006,"$234,362,462 ","$226,072,829 ","$460,435,291 ","$210,000,000 ",FALSE,NA,Twentieth Century Fox,PG-13,X-Men,57,"$460,435,291 ","$210,000,000 ","$525,000,000 ",Flop
+Superman Returns,28/06/2006,"$200,081,192 ","$191,000,000 ","$391,081,192 ","$270,000,000 ",FALSE,NA,Warner Bros.,PG-13,Superman,74,"$591,086,599 ","$408,082,478 ","$675,000,000 ",Flop
+Ghost Rider,16/02/2007,"$115,802,596 ","$112,935,797 ","$228,738,393 ","$110,000,000 ",FALSE,NA,Sony Pictures Entertainment ,PG-13,Ghost Rider,27,"$228,738,393 ","$110,000,000 ","$275,000,000 ",Flop
+Spider-Man 3,1/5/2007,"$336,530,303 ","$558,453,070 ","$894,983,373 ","$258,000,000 ",FALSE,NA,Sony Pictures Entertainment ,PG-13,Spider-Man,63,"$894,983,373 ","$258,000,000 ","$645,000,000 ",Success
+Fantastic Four: Rise of the Silver Surfer,15/06/2007,"$131,921,738 ","$169,991,393 ","$301,913,131 ","$130,000,000 ",FALSE,NA,Twentieth Century Fox,PG,Fantastic Four,38,"$301,913,131 ","$130,000,000 ","$325,000,000 ",Flop
+Iron Man,2/5/2008,"$319,034,126 ","$266,762,121 ","$585,796,247 ","$140,000,000 ",TRUE,1,Paramount Pictures,PG-13,Iron Man,94,"$585,796,247 ","$140,000,000 ","$350,000,000 ",Success
+The Incredible Hulk,13/06/2008,"$134,806,913 ","$129,964,083 ","$264,770,996 ","$150,000,000 ",TRUE,1,Universal Pictures,PG-13,Hulk,67,"$264,770,996 ","$150,000,000 ","$375,000,000 ",Flop
+The Dark Knight,18/07/2008,"$534,987,076 ","$472,349,861 ","$1,007,336,937 ","$185,000,000 ",FALSE,NA,Warner Bros.,PG-13,Batman,94,"$1,425,605,587 ","$261,816,105 ","$462,500,000 ",Success
+Punisher: War Zone,5/12/2008,"$8,050,977 ","$2,110,516 ","$10,161,493 ","$35,000,000 ",FALSE,NA,Lions Gate Films,R,Punisher,29,"$10,161,493 ","$35,000,000 ","$87,500,000 ",Flop
+Watchmen,6/3/2009,"$107,509,799 ","$77,873,014 ","$185,382,813 ","$130,000,000 ",FALSE,NA,Warner Bros.,R,Watchmen,65,"$263,294,614 ","$184,635,778 ","$325,000,000 ",Flop
+X-Men Origins: Wolverine,1/5/2009,"$179,883,157 ","$193,179,707 ","$373,062,864 ","$150,000,000 ",FALSE,NA,Twentieth Century Fox,PG-13,X-Men,38,"$373,062,864 ","$150,000,000 ","$375,000,000 ",Flop
+Iron Man 2,7/5/2010,"$312,433,331 ","$311,500,000 ","$623,933,331 ","$200,000,000 ",TRUE,1,Paramount Pictures,PG-13,Iron Man,72,"$623,933,331 ","$200,000,000 ","$500,000,000 ",Success
+Jonah Hex,18/06/2010,"$10,547,117 ","$356,195 ","$10,903,312 ","$47,000,000 ",FALSE,NA,Warner Bros.,PG-13,Jonah Hex,12,"$15,235,795 ","$65,675,672 ","$117,500,000 ",Flop
+Thor,6/5/2011,"$181,030,624 ","$268,295,994 ","$449,326,618 ","$150,000,000 ",TRUE,1,Paramount Pictures,PG-13,Thor,77,"$449,326,618 ","$150,000,000 ","$375,000,000 ",Success
+X-Men: First Class,3/6/2011,"$146,408,305 ","$206,208,385 ","$352,616,690 ","$160,000,000 ",FALSE,NA,Twentieth Century Fox,PG-13,X-Men,86,"$352,616,690 ","$160,000,000 ","$400,000,000 ",Flop
+Green Lantern,17/06/2011,"$116,601,172 ","$120,600,000 ","$237,201,172 ","$200,000,000 ",FALSE,NA,Warner Bros.,PG-13,Green Lantern,25,"$321,311,879 ","$270,919,301 ","$500,000,000 ",Flop
+Captain America: The First Avengers,22/07/2011,"$176,654,505 ","$193,915,269 ","$370,569,774 ","$140,000,000 ",TRUE,1,Paramount Pictures,PG-13,Captain America,80,"$370,569,774 ","$140,000,000 ","$350,000,000 ",Success
+Ghost Rider: Spirit of Vengeance,17/02/2012,"$51,774,002 ","$80,789,928 ","$132,563,930 ","$57,000,000 ",FALSE,NA,Sony Pictures Entertainment ,PG-13,Ghost Rider,19,"$132,563,930 ","$57,000,000 ","$142,500,000 ",Flop
+The Avengers,4/5/2012,"$623,357,910 ","$895,455,078 ","$1,518,812,988 ","$220,000,000 ",TRUE,1,Walt Disney Studios Motion Pictures,PG-13,Avengers,91,"$1,518,812,988 ","$220,000,000 ","$550,000,000 ",Success
+The Amazing Spider-Man,3/7/2012,"$262,030,663 ","$495,900,000 ","$757,930,663 ","$230,000,000 ",FALSE,NA,Sony Pictures Entertainment ,PG-13,Spider-Man,71,"$757,930,663 ","$230,000,000 ","$575,000,000 ",Success
+The Dark Knight Rises,20/07/2012,"$448,149,584 ","$636,918,053 ","$1,085,067,637 ","$250,000,000 ",FALSE,NA,Warner Bros.,PG-13,Batman,87,"$1,440,028,167 ","$331,783,042 ","$625,000,000 ",Success
+Iron Man 3,3/5/2013,"$409,013,994 ","$806,563,211 ","$1,215,577,205 ","$200,000,000 ",TRUE,2,Walt Disney Studios Motion Pictures,PG-13,Iron Man,79,"$1,215,577,205 ","$200,000,000 ","$500,000,000 ",Success
+Man of Steel,14/06/2013,"$291,045,518 ","$379,100,000 ","$670,145,518 ","$225,000,000 ",FALSE,NA,Warner Bros.,PG-13,Superman,56,"$876,532,581 ","$294,294,038 ","$562,500,000 ",Success
+The Wolverine,26/07/2013,"$132,556,852 ","$282,271,394 ","$414,828,246 ","$120,000,000 ",FALSE,NA,Twentieth Century Fox,PG-13,X-Men,71,"$414,828,246 ","$120,000,000 ","$300,000,000 ",Success
+Thor: The Dark World,8/11/2013,"$206,362,140 ","$438,421,000 ","$644,783,140 ","$170,000,000 ",TRUE,2,Walt Disney Studios Motion Pictures,PG-13,Thor,67,"$644,783,140 ","$170,000,000 ","$425,000,000 ",Success
+Captain America: The Winter Soldier,4/4/2014,"$259,766,572 ","$454,654,931 ","$714,421,503 ","$170,000,000 ",TRUE,2,Walt Disney Studios Motion Pictures,PG-13,Captain America,90,"$714,421,503 ","$170,000,000 ","$425,000,000 ",Success
+The Amazing Spider-Man 2,2/5/2014,"$202,853,933 ","$506,128,390 ","$708,982,323 ","$200,000,000 ",FALSE,NA,Sony Pictures Entertainment ,PG-13,Spider-Man,51,"$708,982,323 ","$200,000,000 ","$500,000,000 ",Success
+X-Men: Days of Future Past,23/05/2014,"$233,921,534 ","$512,124,166 ","$746,045,700 ","$200,000,000 ",FALSE,NA,Twentieth Century Fox,PG-13,X-Men,90,"$746,045,700 ","$200,000,000 ","$500,000,000 ",Success
+Guardians of the Galaxy,1/8/2014,"$333,718,600 ","$439,631,547 ","$773,350,147 ","$170,000,000 ",TRUE,2,Walt Disney Studios Motion Pictures,PG-13,Guardians of the Galaxy,92,"$773,350,147 ","$170,000,000 ","$425,000,000 ",Success
+Avengers: Age of Ultron,1/5/2015,"$459,005,868 ","$946,012,180 ","$1,405,018,048 ","$250,000,000 ",TRUE,2,Walt Disney Studios Motion Pictures,PG-13,Avengers,76,"$1,405,018,048 ","$250,000,000 ","$625,000,000 ",Success
+Ant-Man,17/07/2015,"$180,202,163 ","$339,109,802 ","$519,311,965 ","$130,000,000 ",TRUE,2,Walt Disney Studios Motion Pictures,PG-13,Ant-Man,83,"$519,311,965 ","$130,000,000 ","$325,000,000 ",Success
+Fantastic Four (2015),7/8/2015,"$56,117,548 ","$111,765,333 ","$167,882,881 ","$120,000,000 ",FALSE,NA,Twentieth Century Fox,PG-13,Fantastic Four,9,"$167,882,881 ","$120,000,000 ","$300,000,000 ",Flop
+Deadpool,12/2/2016,"$363,070,709 ","$419,541,446 ","$782,612,155 ","$58,000,000 ",FALSE,NA,Twentieth Century Fox,R,X-Men,85,"$782,612,155 ","$58,000,000 ","$145,000,000 ",Success
+Batman v Superman: Dawn of Justice,23/03/2016,"$330,360,194 ","$544,002,609 ","$874,362,803 ","$250,000,000 ",FALSE,NA,Warner Bros.,PG-13,Justice League,29,"$1,110,049,834 ","$317,388,225 ","$625,000,000 ",Success
+Captain America: Civil War,6/5/2016,"$408,084,349 ","$746,962,067 ","$1,155,046,416 ","$250,000,000 ",TRUE,3,Walt Disney Studios Motion Pictures,PG-13,Captain America,91,"$1,155,046,416 ","$250,000,000 ","$625,000,000 ",Success
+X-Men: Apocalypse,27/05/2016,"$155,442,489 ","$388,491,616 ","$543,934,105 ","$178,000,000 ",FALSE,NA,Twentieth Century Fox,PG-13,X-Men,47,"$543,934,105 ","$178,000,000 ","$445,000,000 ",Success
+Suicide Squad,5/8/2016,"$325,100,054 ","$424,100,000 ","$749,200,054 ","$175,000,000 ",FALSE,NA,Warner Bros.,PG-13,Suicide Squad,26,"$951,149,103 ","$222,171,758 ","$437,500,000 ",Success
+Doctor Strange,4/11/2016,"$232,641,920 ","$445,154,156 ","$677,796,076 ","$165,000,000 ",TRUE,3,Walt Disney Studios Motion Pictures,PG-13,Doctor Strange,89,"$677,796,076 ","$165,000,000 ","$412,500,000 ",Success
+The Lego Batman Movie,10/2/2017,"$175,936,671 ","$136,400,000 ","$312,336,671 ","$80,000,000 ",FALSE,NA,Warner Bros.,PG,Batman,89,"$388,256,683 ","$99,445,686 ","$200,000,000 ",Success
+Logan,3/3/2017,"$226,277,068 ","$392,902,882 ","$619,179,950 ","$97,000,000 ",FALSE,NA,Twentieth Century Fox,R,X-Men,94,"$619,179,950 ","$97,000,000 ","$242,500,000 ",Success
+Guardians of the Galaxy Vol. 2,5/5/2017,"$389,813,101 ","$473,942,950 ","$863,756,051 ","$200,000,000 ",TRUE,3,Walt Disney Studios Motion Pictures,PG-13,Guardians of the Galaxy,85,"$863,756,051 ","$200,000,000 ","$500,000,000 ",Success
+Wonder Woman,2/6/2017,"$412,845,172 ","$411,125,510 ","$823,970,682 ","$149,000,000 ",FALSE,NA,Warner Bros.,PG-13,Wonder Woman,93,"$1,024,254,126 ","$185,217,591 ","$372,500,000 ",Success
+Spider-Man: Homecoming,7/7/2017,"$334,201,140 ","$545,965,784 ","$880,166,924 ","$175,000,000 ",TRUE,3,Sony Pictures Entertainment ,PG-13,Spider-Man,92,"$880,166,924 ","$175,000,000 ","$437,500,000 ",Success
+Thor: Ragnarok,3/11/2017,"$315,058,289 ","$540,243,517 ","$855,301,806 ","$180,000,000 ",TRUE,3,Walt Disney Studios Motion Pictures,PG-13,Thor,93,"$855,301,806 ","$180,000,000 ","$450,000,000 ",Success
+Justice League,17/11/2017,"$229,024,295 ","$432,300,000 ","$661,324,295 ","$300,000,000 ",FALSE,NA,Warner Bros.,PG-13,Justice League,39,"$822,073,106 ","$372,921,324 ","$750,000,000 ",Flop
+Black Panther,16/02/2018,"$700,426,566 ","$649,499,517 ","$1,349,926,083 ","$200,000,000 ",TRUE,3,Walt Disney Studios Motion Pictures,PG-13,Black Panther,96,"$1,349,926,083 ","$200,000,000 ","$500,000,000 ",Success
+Avengers: Infinity War,27/04/2018,"$678,815,482 ","$1,373,599,557 ","$2,052,415,039 ","$325,000,000 ",TRUE,3,Walt Disney Studios Motion Pictures,PG-13,Avengers,85,"$2,052,415,039 ","$325,000,000 ","$812,500,000 ",Success
+Deadpool 2,18/05/2018,"$318,491,426 ","$416,055,185 ","$734,546,611 ","$110,000,000 ",FALSE,NA,Twentieth Century Fox,R,X-Men,84,"$734,546,611 ","$110,000,000 ","$275,000,000 ",Success
+Ant-Man and the Wasp,6/7/2018,"$216,648,740 ","$406,025,399 ","$622,674,139 ","$162,000,000 ",TRUE,3,Walt Disney Studios Motion Pictures,PG-13,Ant-Man,87,"$622,674,139 ","$162,000,000 ","$405,000,000 ",Success
+Teen Titans Go! To the Movies,27/07/2018,"$29,790,236 ","$22,600,000 ","$52,390,236 ","$10,000,000 ",FALSE,NA,Warner Bros.,PG,Teen Titans,91,"$63,572,054 ","$12,134,333 ","$25,000,000 ",Success
+Venom,5/10/2018,"$213,515,506 ","$642,569,645 ","$856,085,151 ","$100,000,000 ",FALSE,NA,Sony Pictures Entertainment ,PG-13,Spider-Man Allies and Villains,30,"$856,085,151 ","$100,000,000 ","$250,000,000 ",Success
+Spider-Man: Into the Spider-Verse,14/12/2018,"$190,241,310 ","$194,057,426 ","$384,298,736 ","$90,000,000 ",FALSE,NA,Sony Pictures Entertainment ,PG,Spider-Man,97,"$384,298,736 ","$90,000,000 ","$225,000,000 ",Success
+Aquaman,21/12/2018,"$335,061,807 ","$816,900,000 ","$1,151,961,807 ","$160,000,000 ",FALSE,NA,Warner Bros.,PG-13,Aquaman,66,"$1,397,828,760 ","$194,149,320 ","$400,000,000 ",Success
+Captain Marvel,8/3/2019,"$426,829,839 ","$704,586,607 ","$1,131,416,446 ","$152,000,000 ",TRUE,3,Walt Disney Studios Motion Pictures,PG-13,Captain Marvel,79,"$1,131,416,446 ","$152,000,000 ","$380,000,000 ",Success
+Shazam!,5/4/2019,"$140,480,049 ","$227,318,962 ","$367,799,011 ","$100,000,000 ",FALSE,NA,Warner Bros.,PG-13,Shazam,90,"$438,356,630 ","$119,183,744 ","$250,000,000 ",Success
+Avengers: Endgame,26/04/2019,"$858,373,000 ","$1,941,066,100 ","$2,799,439,100 ","$356,000,000 ",TRUE,3,Walt Disney Studios Motion Pictures,PG-13,Avengers,94,"$2,799,439,100 ","$356,000,000 ","$890,000,000 ",Success
+Dark Phoenix,7/6/2019,"$65,845,974 ","$186,597,000 ","$252,442,974 ","$200,000,000 ",FALSE,NA,Twentieth Century Fox,PG-13,X-Men,22,"$252,442,974 ","$200,000,000 ","$500,000,000 ",Flop
+Spider-Man: Far From Home,2/7/2019,"$390,532,085 ","$741,395,911 ","$1,131,927,996 ","$160,000,000 ",TRUE,3,Sony Pictures Entertainment ,PG-13,Spider-Man,90,"$1,131,927,996 ","$160,000,000 ","$400,000,000 ",Success
+Joker,4/10/2019,"$335,477,657 ","$743,480,625 ","$1,078,958,282 ","$55,000,000 ",FALSE,NA,Warner Bros.,R,Batman Allies & Villains,69,"$1,285,942,872 ","$65,551,059 ","$137,500,000 ",Success
+Birds of Prey (and the Fantabulous Emancipation of One Harley Quinn),7/2/2020,"$84,172,791 ","$121,200,000 ","$205,372,791 ","$84,500,000 ",FALSE,NA,Warner Bros.,R,Birds of Prey,78,"$241,788,079 ","$99,482,958 ","$211,250,000 ",Flop
+The New Mutants,28/08/2020,"$23,852,659 ","$25,316,935 ","$49,169,594 ","$67,000,000 ",FALSE,NA,20th Century Studios,PG-13,X-Men,36,"$49,169,594 ","$67,000,000 ","$167,500,000 ",Flop
+Wonder Woman 1984,25/12/2020,"$46,801,036 ","$122,800,000 ","$169,601,036 ","$200,000,000 ",FALSE,NA,Warner Bros.,PG-13,Wonder Woman,58,"$199,673,523 ","$235,462,622 ","$500,000,000 ",Flop
+Black Widow,9/7/2021,"$183,651,655 ","$196,100,000 ","$379,751,655 ","$247,500,000 ",TRUE,4,Walt Disney Studios Motion Pictures,PG-13,Black Widow,79,"$379,751,655 ","$247,500,000 ","$618,750,000 ",Flop
+The Suicide Squad,6/8/2021,"$55,817,425 ","$112,900,000 ","$168,717,425 ","$185,000,000 ",FALSE,NA,Warner Bros.,R,Suicide Squad,90,"$189,720,141 ","$208,029,645 ","$462,500,000 ",Flop
+Shang-Chi and the Legend of the Ten Rings,3/9/2021,"$224,543,292 ","$207,700,000 ","$432,243,292 ","$200,000,000 ",TRUE,4,Walt Disney Studios Motion Pictures,PG-13,Shang-Chi,92,"$432,243,292 ","$200,000,000 ","$500,000,000 ",Flop
+Venom: Let There Be Carnage,1/10/2021,"$213,550,366 ","$293,313,226 ","$506,863,592 ","$110,000,000 ",FALSE,NA,Sony Pictures Entertainment ,PG-13,Spider-Man Allies and Villains,57,"$506,863,592 ","$110,000,000 ","$275,000,000 ",Success
+Eternals,5/11/2021,"$164,870,234 ","$237,194,665 ","$402,064,899 ","$236,200,000 ",TRUE,4,Walt Disney Studios Motion Pictures,PG-13,Eternals,47,"$402,064,899 ","$236,200,000 ","$590,500,000 ",Flop
+Spider-Man: No Way Home,17/12/2021,"$814,115,070 ","$1,107,732,041 ","$1,921,847,111 ","$200,000,000 ",TRUE,4,Sony Pictures Entertainment ,PG-13,Spider-Man,93,"$1,921,847,111 ","$200,000,000 ","$500,000,000 ",Success
+The Batman,4/3/2022,"$369,345,583 ","$402,900,000 ","$772,245,583 ","$200,000,000 ",FALSE,NA,Warner Bros.,PG-13,Batman,85,"$804,033,595 ","$208,232,617 ","$500,000,000 ",Success
+Morbius,1/4/2022,"$73,865,530 ","$93,595,431 ","$167,460,961 ","$75,000,000 ",FALSE,NA,Columbia Pictures,PG-13,Spider-Man Allies and Villains,15,"$167,460,961 ","$75,000,000 ","$187,500,000 ",Flop
+Doctor Strange in the Multiverse of Madness,6/5/2022,"$411,331,607 ","$544,444,197 ","$955,775,804 ","$294,500,000 ",TRUE,4,Walt Disney Studios Motion Pictures,PG-13,Doctor Strange,73,"$955,775,804 ","$294,500,000 ","$736,250,000 ",Success
+Thor: Love and Thunder,8/7/2022,"$343,256,830 ","$417,671,251 ","$760,928,081 ","$250,000,000 ",TRUE,4,Walt Disney Studios Motion Pictures,PG-13,Thor,63,"$760,928,081 ","$250,000,000 ","$625,000,000 ",Success
+DC League of Super-Pets,29/07/2022,"$93,657,117 ","$113,900,000 ","$207,557,117 ","$90,000,000 ",FALSE,NA,Warner Bros.,PG,Justice League,72,"$216,100,809 ","$93,704,678 ","$225,000,000 ",Flop
+Black Adam,21/10/2022,"$168,152,111 ","$225,100,000 ","$393,252,111 ","$200,000,000 ",FALSE,NA,Warner Bros.,PG-13,Shazam,38,"$409,439,582 ","$208,232,617 ","$500,000,000 ",Flop
+Black Panther: Wakanda Forever,11/11/2022,"$453,829,060 ","$405,379,776 ","$859,208,836 ","$250,000,000 ",TRUE,4,Walt Disney Studios Motion Pictures,PG-13,Black Panther,83,"$859,208,836 ","$250,000,000 ","$625,000,000 ",Success
+Ant-Man and the Wasp: Quantumania,17/02/2023,"$214,504,909 ","$261,566,271 ","$476,071,180 ","$200,000,000 ",TRUE,5,Walt Disney Studios Motion Pictures,PG-13,Ant-Man,46,"$476,071,180 ","$200,000,000 ","$500,000,000 ",Flop
+Shazam! Fury of the Gods,17/03/2023,"$57,638,006 ","$76,200,000 ","$133,838,006 ","$125,000,000 ",FALSE,NA,Warner Bros.,PG-13,Shazam,49,"$133,838,006 ","$125,000,000 ","$312,500,000 ",Flop
+Guardians of the Galaxy Vol. 3,5/5/2023,"$358,995,815 ","$486,559,962 ","$845,555,777 ","$250,000,000 ",TRUE,5,Walt Disney Studios Motion Pictures,PG-13,Guardians of the Galaxy,82,"$845,555,777 ","$250,000,000 ","$625,000,000 ",Success
+Spider-Man: Across the Spider-Verse,2/6/2023,"$381,311,319 ","$309,205,354 ","$690,516,673 ","$100,000,000 ",FALSE,NA,Columbia Pictures,PG,Spider-Man,96,"$690,516,673 ","$100,000,000 ","$250,000,000 ",Success
+The Flash,16/06/2023,"$108,133,313 ","$162,500,000 ","$270,633,313 ","$200,000,000 ",FALSE,NA,Warner Bros.,PG-13,Flash,63,"$270,633,313 ","$200,000,000 ","$500,000,000 ",Flop
+Blue Beetle,18/08/2023,"$72,488,072 ","$56,800,000 ","$129,288,072 ","$120,000,000 ",FALSE,NA,Warner Bros.,PG-13,Blue Beetle,78,"$129,288,072 ","$120,000,000 ","$300,000,000 ",Flop
+The Marvels,10/11/2023,"$84,500,223 ","$121,373,601 ","$205,873,824 ","$219,800,000 ",TRUE,5,Walt Disney Studios Motion Pictures,PG-13,Captain Marvel,62,"$205,873,824 ","$219,800,000 ","$549,500,000 ",Flop
+Aquaman and the Lost Kingdom,20/12/2023,"$124,436,589 ","$309,900,000 ","$434,336,589 ","$205,000,000 ",FALSE,NA,Warner Bros.,PG-13,Aquaman,35,"$434,336,589 ","$205,000,000 ","$512,500,000 ",Flop
+Madame Web,14/02/2024,"$42,619,699 ","$54,000,000 ","$96,619,699 ","$80,000,000 ",FALSE,NA,Columbia Pictures,PG-13,Spider-Man Allies and Villains,13,"$96,619,699 ","$80,000,000 ","$200,000,000 ",Flop
+Deadpool & Wolverine,26/07/2024,"$636,745,858 ","$701,327,787 ","$1,338,073,645 ","$446,100,000 ",TRUE,5,Walt Disney Studios Motion Pictures,R,X-Men,77,,,"$1,115,250,000 ",
+Joker: Folie á Deux,4/10/2024,"$58,300,287 ","$149,200,000 ","$207,500,287 ","$190,000,000 ",FALSE,NA,Warner Bros.,R,Batman Allies & Villains,31,,,"$475,000,000 ",
+Venom: The Last Dance,25/10/2024,"$139,755,882 ","$339,181,736 ","$478,937,618 ","$120,000,000 ",FALSE,NA,Sony Pictures Entertainment,PG-13,Spider-Man Allies and Villains,40,,,"$300,000,000 ",
+Kraven the Hunter,13/12/2024,"$25,026,310 ","$37,050,223 ","$62,076,533 ","$110,000,000 ",FALSE,NA,Columbia Pictures,R,Spider-Man Allies and Villains,15,,,"$275,000,000 ",
+Captain America: Brave New World,14/02/2025,"$200,500,001 ","$214,601,576 ","$415,101,577 ","$180,000,000 ",TRUE,5,Walt Disney Studios Motion Pictures,PG-13,Captain America,46,,,"$450,000,000 ",
+Thunderbolts*,2/5/2025,"$190,274,328 ","$192,162,589 ","$382,436,917 ","$180,000,000 ",TRUE,5,Walt Disney Studios Motion Pictures,PG-13,Avengers,88,,,"$450,000,000 ",
+Superman (2025),11/7/2025,"$354,223,803 ","$264,500,000 ","$618,723,803 ","$225,000,000 ",FALSE,NA,Warner Bros.,PG-13,Superman,83,,,"$562,500,000 ",
+The Fantastic Four: First Steps,25/07/2025,"$274,286,610 ","$247,572,118 ","$521,858,728 ","$297,600,000 ",TRUE,6,Walt Disney Studios Motion Pictures,PG-13,Fantastic Four,86,,,"$744,000,000 ",
+Supergirl (2026),26/06/2026,"$72,366,532 ","$54,100,000 ","$126,466,532 ","$132,000,000 ",FALSE,NA,Warner Bros.,PG-13,Superman Allies & Villains,52,,,"$330,000,000 ",
+Spider-Man: Brand New Day,31/07/2026,"$965,633,936 ","$1,569,673,137 ","$2,535,307,073 ","$225,000,000 ",TRUE,6,Sony Pictures Entertainment,PG-13,Spider-Man,90,,,"$562,500,000 ",
+Clayface,23/10/2026,"$67,655,308 ","$68,300,000 ","$135,955,308 ","$40,000,000 ",FALSE,NA,Warner Bros.,R,Batman Allies & Villains,77,,,"$100,000,000 ",
