@@ -85,3 +85,12 @@
 | :--- | :---: | :---: |
 | 0.4617272301415519 |     0.5378355444259866 |    0.6351201315885447 |
 
+**Comparing budget ranges by total films, RT score, hit-rate on financial successes vs flops, and Hollywood studios ROI criteria.**
+| budget_ranges    | total_movies | average_rt_score | avg_studio_net_roi | successes | flops | success_rate_pct |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: | 
+ Under $100M Budget |           23 |             47.3 |               0.47 |         9 |    14 |             39.1
+ $100M-$199M Budget |           41 |             58.5 |               0.36 |        23 |    18 |             56.1
+ $200M-$299M Budget |           46 |             70.5 |               0.40 |        28 |    18 |             60.9
+ $300M+ Budget      |           14 |             72.1 |               0.57 |        11 |     3 |             78.6
+
+
