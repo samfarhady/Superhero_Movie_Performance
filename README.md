@@ -150,3 +150,24 @@ Query was capped at `LIMIT 10`, returning the 9 films that met the criteria.
 
 ## Year-over-Year Saturation (Exported CSV)
 Full 38-year `LAG()` output is saved in `yoy_superhero_movie_saturation.csv` 
+
+---
+
+## Power BI Dashboard
+
+Explore the interactive two-page report analyzing 124 superhero films (1978–2025) across box office returns, critical reception, release saturation, and studio performance.
+
+* **Live Interactive Dashboard:** [View in Power BI](YOUR_POWER_BI_LINK)
+
+### Overview & Trends
+![Overview and Trends](superhero-sql-portfolio/power_bi/page1_overview.png)
+
+### Studio & Franchise Breakdown
+![Studio and Franchise Breakdown](superhero-sql-portfolio/power_bi/page2_breakdown.png)
+
+### Key Insights
+* **Strong Film-Level Returns:** Across all 124 films, the average Studio Net ROI is **41.9%** above the `2.5×` adjusted budget break-even threshold *(compared to an unweighted yearly average of 25.9%, as earlier decades with 1–2 releases drag down the annual mean)*.
+* **Saturation vs. Volatility:** Annual release volume peaked between 2018 and 2021, while average Studio Net ROI became noticeably more volatile in the post-2020 era.
+* **Critical Reception Matters:** Films clearing a 50% Rotten Tomatoes score correlate heavily with profitable runs, though major outliers exist on both sides of the break-even line.
+* **Studio & Franchise Concentration:** Warner Bros. and Walt Disney/Buena Vista account for the bulk of total releases, with break-even rates varying significantly across distributors and top character families.
+
