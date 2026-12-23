@@ -157,7 +157,7 @@ Full 38-year `LAG()` output is saved in `yoy_superhero_movie_saturation.csv`
 
 Explore the interactive two-page report analyzing 124 superhero films (1978–2025) across box office returns, critical reception, release saturation, and studio performance.
 
-* **Dashboard Previews:** [2-Page PDF Snapshot](Superhero_Movie_Performance.pdf) | `.pbix` export *(requires Power BI Desktop on Windows; public web publishing is restricted by university tenant policy)*
+* **Dashboard Previews:** [2-Page PDF Snapshot](superhero-sql-portfolio/power_bi/Superhero_Movie_Performance.pdf) | `.pbix` export *(requires Power BI Desktop on Windows; public web publishing is restricted by university tenant policy)*
 
 ### Overview & Trends
 ![Overview and Trends](superhero-sql-portfolio/power_bi/page1_overview.png)
